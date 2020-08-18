@@ -14,9 +14,7 @@ For a better experience, while using our Service, I may require you to provide u
 The app does use third party services that may collect information used to identify you.
 Link to privacy policy of third party service providers used by the app
 
-**_Google Analytics for Firebase_**
-
-**_Firebase Crashlytics_**
+**_[Google for Firebase](https://firebase.google.com/policies/analytics)_**
 
 ### Log Data
 
